@@ -1,0 +1,16 @@
+C:\Users\halis\source\repos\WinFormsApp1\WinFormsApp19\bin\Debug\net8.0-windows\WinFormsApp19.exe
+C:\Users\halis\source\repos\WinFormsApp1\WinFormsApp19\bin\Debug\net8.0-windows\WinFormsApp19.deps.json
+C:\Users\halis\source\repos\WinFormsApp1\WinFormsApp19\bin\Debug\net8.0-windows\WinFormsApp19.runtimeconfig.json
+C:\Users\halis\source\repos\WinFormsApp1\WinFormsApp19\bin\Debug\net8.0-windows\WinFormsApp19.dll
+C:\Users\halis\source\repos\WinFormsApp1\WinFormsApp19\bin\Debug\net8.0-windows\WinFormsApp19.pdb
+C:\Users\halis\source\repos\WinFormsApp1\WinFormsApp19\obj\Debug\net8.0-windows\WinFormsApp19.Form1.resources
+C:\Users\halis\source\repos\WinFormsApp1\WinFormsApp19\obj\Debug\net8.0-windows\WinFormsApp19.csproj.GenerateResource.cache
+C:\Users\halis\source\repos\WinFormsApp1\WinFormsApp19\obj\Debug\net8.0-windows\WinFormsApp19.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\halis\source\repos\WinFormsApp1\WinFormsApp19\obj\Debug\net8.0-windows\WinFormsApp19.AssemblyInfoInputs.cache
+C:\Users\halis\source\repos\WinFormsApp1\WinFormsApp19\obj\Debug\net8.0-windows\WinFormsApp19.AssemblyInfo.cs
+C:\Users\halis\source\repos\WinFormsApp1\WinFormsApp19\obj\Debug\net8.0-windows\WinFormsApp19.csproj.CoreCompileInputs.cache
+C:\Users\halis\source\repos\WinFormsApp1\WinFormsApp19\obj\Debug\net8.0-windows\WinFormsApp19.dll
+C:\Users\halis\source\repos\WinFormsApp1\WinFormsApp19\obj\Debug\net8.0-windows\refint\WinFormsApp19.dll
+C:\Users\halis\source\repos\WinFormsApp1\WinFormsApp19\obj\Debug\net8.0-windows\WinFormsApp19.pdb
+C:\Users\halis\source\repos\WinFormsApp1\WinFormsApp19\obj\Debug\net8.0-windows\WinFormsApp19.genruntimeconfig.cache
+C:\Users\halis\source\repos\WinFormsApp1\WinFormsApp19\obj\Debug\net8.0-windows\ref\WinFormsApp19.dll
